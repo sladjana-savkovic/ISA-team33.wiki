@@ -29,7 +29,7 @@ Tip nešto od:
 
 # GIT instrukcije
 
-> Kloniranje repozitorijuma
+### > Kloniranje repozitorijuma
 
 git clone https://github.com/sladjana-savkovic/ISA-team33.git 
 
@@ -37,24 +37,24 @@ Prebaciti se u folder u kom se nalazi repozitorijum
 
 Napraviti develop granu: git checkout develop
 
-> Pravljenje nove grane
+### > Pravljenje nove grane
 
 git checkout develop
 (develop) git checkout -b nova-grana
 (nova-grana) git push -u origin nova-grana
 
-> Pravljenje commitova
+### > Pravljenje commitova
 
 git checkout neka-grana
 (neka-grana) git add . 
 (neka-grana) git commit -m "commit message"
 (neka-grana) git push
 
-> Brisanje grane (lokalno)
+### > Brisanje grane (lokalno)
 
 git branch -d ime-grane
 
-> Povlačenje izmjena sa developa na drugu granu
+### > Povlačenje izmjena sa developa na drugu granu
 
 git checkout develop
 (develop) git pull
