@@ -1,6 +1,6 @@
 # Konvencije tima
 
-### > Imenovanje grana
+> ### Imenovanje grana
 
 Grane imenovati u formatu prefiks-opis, gdje je:
 
@@ -12,7 +12,7 @@ Prefiks neka od mogućih riječi:
 - documentation za dodavanje dokumentacije
 - test za dodavanje testova
 
-### > Pisanje commit message-a
+> ### Pisanje commit message-a
 
 Commit message pisati u formatu tip: opis, gdje je:
 
