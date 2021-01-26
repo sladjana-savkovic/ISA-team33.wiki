@@ -41,6 +41,8 @@ Napraviti main granu: git checkout main
 
 git checkout main 
 
+(main) git pull
+
 (main) git checkout -b nova-grana
 
 (nova-grana) git push -u origin nova-grana
