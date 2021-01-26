@@ -35,13 +35,13 @@ git clone https://github.com/sladjana-savkovic/ISA-team33.git
 
 Prebaciti se u folder u kom se nalazi repozitorijum
 
-Napraviti develop granu: git checkout develop
+Napraviti main granu: git checkout main 
 
 > ### Pravljenje nove grane
 
-git checkout develop
+git checkout main 
 
-(develop) git checkout -b nova-grana
+(main) git checkout -b nova-grana
 
 (nova-grana) git push -u origin nova-grana
 
@@ -61,11 +61,11 @@ git branch -d ime-grane
 
 > ### Povlačenje izmjena sa developa na drugu granu
 
-git checkout develop
+git checkout main 
 
-(develop) git pull
+(main) git pull
 
 git checkout neka-grana
 
-(neka-grana) git merge develop -m "commit message" (commit message napisati u skladu sa konvencijom!)
+(neka-grana) git merge main-m "commit message" (commit message napisati u skladu sa konvencijom!)
 
