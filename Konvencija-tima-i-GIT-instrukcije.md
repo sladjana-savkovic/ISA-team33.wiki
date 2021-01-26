@@ -40,14 +40,19 @@ Napraviti develop granu: git checkout develop
 > ### Pravljenje nove grane
 
 git checkout develop
+
 (develop) git checkout -b nova-grana
+
 (nova-grana) git push -u origin nova-grana
 
 > ### Pravljenje commitova
 
 git checkout neka-grana
+
 (neka-grana) git add . 
+
 (neka-grana) git commit -m "commit message"
+
 (neka-grana) git push
 
 > ### Brisanje grane (lokalno)
@@ -57,7 +62,10 @@ git branch -d ime-grane
 > ### Povlačenje izmjena sa developa na drugu granu
 
 git checkout develop
+
 (develop) git pull
+
 git checkout neka-grana
+
 (neka-grana) git merge develop -m "commit message" (commit message napisati u skladu sa konvencijom!)
 
