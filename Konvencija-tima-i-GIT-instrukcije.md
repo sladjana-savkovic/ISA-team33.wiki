@@ -61,7 +61,7 @@ git checkout neka-grana
 
 git branch -d ime-grane
 
-> ### Povlačenje izmjena sa developa na drugu granu
+> ### Povlačenje izmjena sa main-a na drugu granu
 
 git checkout main 
 
