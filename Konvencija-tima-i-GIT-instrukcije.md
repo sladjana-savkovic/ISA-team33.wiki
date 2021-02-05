@@ -71,3 +71,5 @@ git checkout neka-grana
 
 (neka-grana) git merge main -m "commit message" (commit message napisati u skladu sa konvencijom!)
 
+(neka-grana) git push
+
